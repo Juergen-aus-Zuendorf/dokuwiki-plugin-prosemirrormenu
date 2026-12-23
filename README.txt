@@ -1,5 +1,7 @@
-ProseMirror Syntax Menu – grouped generic syntax templates
+ProseMirror Menu – grouped generic syntax templates
 ==========================================================
+
+See https://www.dokuwiki.org/plugin:prosemirrormenu
 
 Adds configurable syntax insertion entries to ProseMirror's existing Plugins
 (puzzle) menu. It does not modify the ProseMirror plugin itself.
