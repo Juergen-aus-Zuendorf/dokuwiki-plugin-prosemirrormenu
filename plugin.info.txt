@@ -1,0 +1,7 @@
+base   prosemirrormenu
+author OpenAI
+email
+date   2026-11-19
+name   ProseMirror Menu
+desc   Configurable ProseMirror menu for inserting syntax from DokuWiki plugins.
+url    https://www.dokuwiki.org/plugin:prosemirror
